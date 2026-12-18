@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /mgnsoft/
+
+Sitemap: https://mgnsoftware.github.io/mgnsoft/sitemap.xml
